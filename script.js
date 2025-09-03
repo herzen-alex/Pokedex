@@ -150,3 +150,13 @@ function alertShow() {
     alertShowRef.innerHTML = '';
     alertShowRef.innerHTML = getTemplateAlert();
 }
+
+function openImprit() {
+    let overlayRef = document.getElementById('open_imprit');
+    overlayRef.classList.toggle('imp_none');
+    overlayRef.innerHTML = getImpritHtml();
+}
+
+function overlayProtection(event) {
+    event.stopPropagation();
+}

@@ -167,3 +167,39 @@ function noFoundTemplate() {
         <p>Kein Pokemon gefunden! Überprüfen Sie eingabe</p>
     `;
 }
+
+function getImpritHtml() {
+    return `
+            <div onclick="overlayProtection (event)" class="imp_content">
+                <div class="imp_main">
+                    <h2>Impressum</h2>
+                    <img onclick="openImprit()" class="close_icon" src="./assets/img/cancel.svg" alt="">
+                </div>
+                <div>
+                    <p>Alex Herzen</p>
+                    <p>Mühlstraße 8</p>
+                    <p>90547 Stein</p>
+                </div>
+                <h2>Kontakt</h2>
+                <div class="daten">
+                    <p>E-Mail-Adresse: herzen.alex1@web.de</p>
+                </div> 
+                <div>
+                    <h2>Datenverarbeitung auf dieser Webseite</h2>
+                    <p>Diese Webseite zeigt ausschließlich Inhalte aus einer externen Programmierschnittstelle (API).<br>
+                        Es werden keine personenbezogenen Daten durch uns gespeichert oder ausgewertet.</p>
+                    <p>Der Hosting-Provider erhebt beim Zugriff automatisch technische Informationen<br>
+                        (z. B. IP-Adresse, Browsertyp, Zeitpunkt des Zugriffs). Diese Daten werden nur zur Sicherstellung des<br>
+                        Betriebs benötigt und nicht mit anderen Datenquellen zusammengeführt.</p>
+
+                    <h2>Externe Inhalte</h2>
+                    <p>Beim Laden der Daten (z. B. von <strong>PokeAPI (https://pokeapi.co)</strong>) können technische<br>
+                        Informationen wie Ihre IP-Adresse an den jeweiligen Anbieter übermittelt werden.</p>
+
+                    <h2>Rechte der Nutzer</h2>
+                    <p>Sie haben die gesetzlichen Rechte auf Auskunft, Berichtigung und Löschung Ihrer Daten sowie das Recht<br>
+                        auf Beschwerde bei der zuständigen Datenschutzaufsichtsbehörde.</p>
+                    </div>
+            </div>
+    `;
+}

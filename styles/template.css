@@ -75,6 +75,22 @@
     border-radius: 10px;
 }
 
+.imp_content {
+    background-color: #00202c;
+    border-radius: 10px;
+    margin-left: 16px;
+    margin-right: 16px;
+    padding: 16px;
+}
+
+.imp_main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
 .overlay_btn {
     display: flex;
     

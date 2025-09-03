@@ -87,10 +87,43 @@
 
 .main_footer {
     display: flex;
-    justify-content: center;
-    gap: 16px;
+    justify-content: space-between;
     align-items: center;
     font-size: 32px;
+}
+
+.name {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.imprit {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.imprit:hover {
+    transform: scale(1.1);
+    color: #ff5252;
+}
+
+.open_imprit {
+    height: 100vh;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.385);
+    z-index: 2;
+}
+
+.imp_none {
+    display: none;
 }
 
 .btn_more {
