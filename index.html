@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="./assets/img/pokeball-1594373_640.png">
+    <script src="./scripts/template.js"></script>
+    <script src="./scripts/overlay.js"></script>
+    <script src="./script.js"></script>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./styles/color.css">
+    <link rel="stylesheet" href="./styles/standart.css">
+    <link rel="stylesheet" href="./styles/template.css">
+    <link rel="stylesheet" href="./styles/response.css">
+    <title>Pokedex</title>
+</head>
+<body onload="init()">
+    <header>
+        <div class="max_width">
+            <div class="header_main">
+                <div class="header_content">
+                    <img class="animate-pokeball" src="./assets/img/pokeball-1594373_640.png" alt="">
+                    <h1>Pokedex</h1>
+                </div>
+                <div class="header_input_alert">
+                    <div id="alert"></div>
+                    <div class="header_input">
+                        <input id="input" type="search">
+                        <button onclick="filterAndShowNames()">Search</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div onclick="toggleOverlay()" id="overlay" class="overlay d_none"></div>
+
+    <section class="max_width">
+        <div class="content" id="content"></div>
+        <div id="loader" class="loader_main d_none">
+            <span class="loader"></span>
+        </div>
+
+        <div class="btn_more">
+            <button id="load_more_btn" onclick="morePokemons()">Load more</button>
+            <button id="reset_btn" onclick="resetFilter()" class="btn_none">Reset</button>
+        </div>
+
+    </section>
+
+    <footer >
+        <div class="max_width">
+            <div class="main_footer">
+                <img src="./assets/img/pokeball-1594373_640.png" alt="">
+                <b>Alex Herzen</b>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>

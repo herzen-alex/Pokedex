@@ -1,0 +1,192 @@
+
+.card {
+    position: relative;
+    width: 300px;
+    margin: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #013a4f;
+    border-radius: 8px 8px 0 0 ;
+}
+
+.card_main {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.pokemon_img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease; 
+}
+
+.card:hover .pokemon_img {
+    transform: scale(1.1);
+}
+
+.footer_info img {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .footer_info img {
+    transform: rotate(20deg);
+}
+
+.footer_info {
+    display: flex;
+    background-color: #013a4f;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0 0 8px 8px;
+    padding: 16px;
+}
+
+.footer_info_overlay {
+    display: flex;
+    background-color: #013a4f;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    gap: 24px;
+}
+
+.inner_content {
+    width: 500px;
+    height: 800px;
+    background-color: #00202c;
+    border-radius: 10px;
+}
+
+.overlay_btn {
+    display: flex;
+    
+}
+
+.btn_main {
+    height: 40px;
+    width: 100%;
+    background-color: #00202c;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.overlay_icon img {
+    cursor: pointer;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.overlay_icon img:hover {
+    transform: scale(1.6);
+    filter: drop-shadow(0px 0px 10px rgba(0, 200, 255, 0.8));
+}
+
+.close_icon {
+    cursor: pointer;
+    transition: transform 0.3s ease, filter 0.3s ease, opacity 0.3s ease;
+}
+
+.close_icon:hover {
+    transform: scale(1.2) rotate(-10deg);
+    filter: drop-shadow(0px 0px 10px rgba(255, 0, 0, 0.8));
+    opacity: 0.8;
+}
+
+
+.main_content {
+    display: flex;
+    align-items: center;
+    margin-left: 24px;
+    gap: 200px;
+}
+
+.main_card {
+    display: grid;
+    padding: 16px;
+}
+
+.main_td {
+    padding: 16px;
+}
+
+.content_stats {
+    margin: 10px 0;
+    margin-left: 16px;
+    padding: 8px;
+}
+
+.main_p_stats {
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+.stat_bar {
+    border-radius: 5px;
+    height: 10px;
+    width: 80%;
+    margin-top: 5px;
+}
+
+.stat_fill {
+    background-color: #4caf50;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.evolution_chain {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.chain_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.evolution_step {
+    text-align: center;
+}
+
+.chain_img {
+    width: 100px;
+    object-fit: contain;
+}
+
+.arrow {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.alert {
+    color: red;
+    margin-top: 8px;
+    padding-right: 8px;
+}
+
+.pokemon_img_overlay {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
